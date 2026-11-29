@@ -145,7 +145,7 @@ My public projects, languages, milestones and activity are discovered automatica
 ## 📊 Live GitHub Dashboard
 
 <!-- LIVE_GITHUB_START -->
-<sub>Data last changed: **27 Nov 2026, 00:38 UTC** · GitHub API · refresh checked hourly (not instant)</sub>
+<sub>Data last changed: **29 Nov 2026, 01:21 UTC** · GitHub API · refresh checked hourly (not instant)</sub>
 
 ### 📌 GitHub at a glance
 
@@ -175,6 +175,7 @@ My public projects, languages, milestones and activity are discovered automatica
 
 | Week of (UTC) | Contributions | Relative activity |
 | --- | ---: | --- |
+| 29 Nov 2026 | **0** | `░░░░░░░░░░░░░░` |
 | 22 Nov 2026 | **18** | `███████████░░░` |
 | 15 Nov 2026 | **22** | `██████████████` |
 | 08 Nov 2026 | **9** | `██████░░░░░░░░` |
@@ -186,7 +187,6 @@ My public projects, languages, milestones and activity are discovered automatica
 | 27 Sep 2026 | **5** | `███░░░░░░░░░░░` |
 | 20 Sep 2026 | **6** | `████░░░░░░░░░░` |
 | 13 Sep 2026 | **2** | `█░░░░░░░░░░░░░` |
-| 06 Sep 2026 | **0** | `░░░░░░░░░░░░░░` |
 
 *Bars are scaled relative to the busiest week shown.*
 
@@ -243,7 +243,7 @@ My public projects, languages, milestones and activity are discovered automatica
 | Stars earned | **2** | 5 |
 | Followers | **7** | 10 |
 
-<!-- DATA_HASH:0f907fb634dd5a17ac5c097b84c61811416c3340d748ab75f45df5d67638f13c -->
+<!-- DATA_HASH:eebbd0f4f7b1deb6b996d97f0427df2044844a8a0d6590c7307c05e9c911de5c -->
 <!-- LIVE_GITHUB_END -->
 
 ## 🤝 Connect
