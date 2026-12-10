@@ -145,13 +145,13 @@ My public projects, languages, milestones and activity are discovered automatica
 ## 📊 Live GitHub Dashboard
 
 <!-- LIVE_GITHUB_START -->
-<sub>Data last changed: **06 Dec 2026, 02:23 UTC** · GitHub API · refresh checked hourly (not instant)</sub>
+<sub>Data last changed: **10 Dec 2026, 05:45 UTC** · GitHub API · refresh checked hourly (not instant)</sub>
 
 ### 📌 GitHub at a glance
 
 | Public repositories | Stars on my projects | Forks of my projects | Followers | Following |
 | :---: | :---: | :---: | :---: | :---: |
-| **8** | **2** | **0** | **7** | **12** |
+| **8** | **2** | **0** | **6** | **12** |
 
 ### 🔥 Contributions and streaks
 
@@ -241,9 +241,9 @@ My public projects, languages, milestones and activity are discovered automatica
 | Past-year contributions | **164** | 250 |
 | Public repositories | **8** | 10 |
 | Stars earned | **2** | 5 |
-| Followers | **7** | 10 |
+| Followers | **6** | 10 |
 
-<!-- DATA_HASH:750a4680e8146c357b30e2477229f1ded6f5e781caa29cfd1befbb32d4a6ef13 -->
+<!-- DATA_HASH:19f920d7425897e704f1bc10a25e2e2a5d2037198d57f19b3c57503dbea87b6c -->
 <!-- LIVE_GITHUB_END -->
 
 ## 🤝 Connect
