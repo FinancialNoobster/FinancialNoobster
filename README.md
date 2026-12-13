@@ -145,7 +145,7 @@ My public projects, languages, milestones and activity are discovered automatica
 ## 📊 Live GitHub Dashboard
 
 <!-- LIVE_GITHUB_START -->
-<sub>Data last changed: **11 Dec 2026, 12:04 UTC** · GitHub API · refresh checked hourly (not instant)</sub>
+<sub>Data last changed: **13 Dec 2026, 10:00 UTC** · GitHub API · refresh checked hourly (not instant)</sub>
 
 ### 📌 GitHub at a glance
 
@@ -157,7 +157,7 @@ My public projects, languages, milestones and activity are discovered automatica
 
 | Past-year contributions | Current streak | Longest streak (past year) | Tracked yearly contributions |
 | :---: | :---: | :---: | :---: |
-| **167** | **1 days** | **15 days** | **179** |
+| **167** | **0 days** | **15 days** | **179** |
 
 *GitHub GraphQL contributions; streaks use UTC days and are calculated from the past-year calendar.*
 
@@ -175,6 +175,7 @@ My public projects, languages, milestones and activity are discovered automatica
 
 | Week of (UTC) | Contributions | Relative activity |
 | --- | ---: | --- |
+| 13 Dec 2026 | **0** | `░░░░░░░░░░░░░░` |
 | 06 Dec 2026 | **3** | `██░░░░░░░░░░░░` |
 | 29 Nov 2026 | **11** | `███████░░░░░░░` |
 | 22 Nov 2026 | **18** | `███████████░░░` |
@@ -186,7 +187,6 @@ My public projects, languages, milestones and activity are discovered automatica
 | 11 Oct 2026 | **0** | `░░░░░░░░░░░░░░` |
 | 04 Oct 2026 | **0** | `░░░░░░░░░░░░░░` |
 | 27 Sep 2026 | **5** | `███░░░░░░░░░░░` |
-| 20 Sep 2026 | **6** | `████░░░░░░░░░░` |
 
 *Bars are scaled relative to the busiest week shown.*
 
@@ -243,7 +243,7 @@ My public projects, languages, milestones and activity are discovered automatica
 | Stars earned | **2** | 5 |
 | Followers | **6** | 10 |
 
-<!-- DATA_HASH:d62d8b81c3f9bcb961bf32e460f89d6149afc842d782ea00b510417d4203744b -->
+<!-- DATA_HASH:62a95c058b7e3e055f7c1321ec21b5ec82f273a48ed8c22c147a3f8f869f8b9a -->
 <!-- LIVE_GITHUB_END -->
 
 ## 🤝 Connect
